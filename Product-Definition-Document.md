@@ -1,6 +1,6 @@
 # 1. Introduction
 
-Sequelizer will be a modern web UI for managing and querying the two popular RDBMSes in MySQL and PostgreSQL. With its release, we aim to improve developer experience with MySQL and PostgreSQL during local development and for testing/staging/production environments as a self hosted solution through docker/kubernetes or just plain old VMs.
+Sequelizer is a modern web UI (Under Development) for managing and querying the two popular RDBMSes in MySQL and PostgreSQL. With its release, we aim to improve developer experience with MySQL and PostgreSQL during local development and for testing/staging/production environments as a self hosted solution through docker/kubernetes or just plain old VMs.
 
 # 2. Project Overview
 
